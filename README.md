@@ -1,4 +1,5 @@
 # Plant_Biodiversity_Project.
+Biological data analysis project
 ## Description
 Projet du TP1 : recherche reproductible avec Git, GitHub et Jupyter. Le travail porte sur l'analyse exploratoire d'un jeu de données biologiques végétales.
 
