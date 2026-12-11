@@ -1,0 +1,6 @@
+,Temperature,Rainfall,Height,Leaf_area,Biomass
+Temperature,1.0,-0.903,0.104,-0.145,0.021
+Rainfall,-0.903,1.0,-0.144,0.103,-0.054
+Height,0.104,-0.144,1.0,0.648,0.912
+Leaf_area,-0.145,0.103,0.648,1.0,0.857
+Biomass,0.021,-0.054,0.912,0.857,1.0
